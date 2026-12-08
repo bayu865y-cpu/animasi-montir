@@ -1,0 +1,10 @@
+[hook] Montir ini menolak semua pelanggan yang bayar paling mahal, tapi antreannya paling panjang.
+[tokoh] Namanya tidak ada yang tahu. Yang orang tahu, bengkelnya selalu penuh sejak jam tujuh pagi.
+[korban1] Seorang pelanggan datang bawa motor baru, minta servis kilat, bayar dua kali lipat. Montir cuma geleng.
+[korban2] Koordinator pangkalan sampai marah. Katanya, bengkel ini sombong, menolak rezeki.
+[bukti] Papan harganya jelas, servis cuma lima puluh ribu. Tapi antrean tetap mengular sampai ke jalan.
+[selidik] Akhirnya koordinator membuntuti montir itu seharian.
+[temu] Ternyata montir itu tidak pernah mengecek mesin dulu. Yang dia cek pertama, remnya.
+[penjelasan] Kalau remnya sehat, dia tolak. Kalau remnya blong, dia terima, walau yang punya tidak punya uang.
+[akhir] Soalnya, kata montir, motor yang remnya blong itu bisa membunuh orang di jalan.
+[end] Besoknya pelanggan mahal itu datang lagi. Montir tetap menolak servis kilatnya, kecuali remnya blong.
